@@ -1,0 +1,12 @@
+{
+  "packbits_extent": {
+    "prefix": "packbits_extent",
+    "body": "packbits_extent(${1:encoded})",
+    "description": "Packbits Extent \u00b7 Measure decoded length of a PackBits byte stream, checking run and literal boundaries. Header 128 is a no-op."
+  },
+  "Import packbits_extent": {
+    "prefix": "use_packbits_extent",
+    "body": "use vendor::packbits_extent::packbits_extent;",
+    "description": "Import the installed Packbits Extent module"
+  }
+}
