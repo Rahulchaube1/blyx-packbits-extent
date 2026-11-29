@@ -6,6 +6,9 @@ Measure decoded length of a PackBits byte stream, checking run and literal bound
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-packbits-extent](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-packbits-extent.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-packbits-extent)
+
 ## Function
 
 ```blyx
